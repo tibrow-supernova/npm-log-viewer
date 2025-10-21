@@ -1,11 +1,11 @@
 {
   "name": "@tibrow/operation-logs-viewer",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "A NestJS module for viewing operation logs with MongoDB storage and automatic cleanup",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prepublishOnly": "npm run build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -19,16 +19,16 @@
     "admin",
     "dashboard"
   ],
-  "author": "Your Name",
+  "author": "Md Sidratul Muntaher Tibrow",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/operation-logs-viewer.git"
+    "url": "https://github.com/tibrow-supernova/npm-log-viewer.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/operation-logs-viewer/issues"
+    "url": "https://github.com/tibrow-supernova/npm-log-viewer/issues"
   },
-  "homepage": "https://github.com/yourusername/operation-logs-viewer#readme",
+  "homepage": "https://github.com/tibrow-supernova/npm-log-viewer#readme",
   "engines": {
     "node": ">=14.0.0"
   },
@@ -38,8 +38,10 @@
     "LICENSE"
   ],
   "dependencies": {
-    "mongodb": "^6.0.0" ,
-    "@nestjs/schedule": "^4.1.2"
+    "@nestjs/schedule": "^4.1.2",
+    "dotenv": "^8.2.0",
+    "mongodb": "^6.0.0",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "@nestjs/cli": "^10.0.0",
@@ -49,7 +51,6 @@
     "@types/mongodb": "^4.0.0",
     "@types/node": "^20.19.22",
     "typescript": "^5.0.0",
-    
     "@nestjs/common": "^10.0.0",
     "@nestjs/core": "^10.0.0",
     "@nestjs/platform-express": "^10.0.0",
@@ -57,12 +58,12 @@
     "reflect-metadata": "^0.1.13",
     "rxjs": "^7.0.0"
   },
- "peerDependencies": {
-  "@nestjs/common": "^10.0.0 || ^11.0.0",
-  "@nestjs/core": "^10.0.0 || ^11.0.0",
-  "@nestjs/platform-express": "^10.0.0 || ^11.0.0",
-  "@nestjs/swagger": ">=7.0.0",
-  "reflect-metadata": "^0.1.13 || ^0.2.0",
-  "rxjs": "^7.0.0"
-}
+  "peerDependencies": {
+    "@nestjs/common": "^10.0.0 || ^11.0.0",
+    "@nestjs/core": "^10.0.0 || ^11.0.0",
+    "@nestjs/platform-express": "^10.0.0 || ^11.0.0",
+    "@nestjs/swagger": ">=7.0.0",
+    "reflect-metadata": "^0.1.13 || ^0.2.0",
+    "rxjs": "^7.0.0"
+  }
 }
